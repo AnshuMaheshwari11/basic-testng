@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name ="Automation">
+<!--  
+<test name ="login">
+<classes>
+	<class name = "training.firebaseapp.test.LoginTest"/>
+</classes>
+</test>
+-->
+<test name ="home">
+<classes>
+	<class name = "training.firebaseapp.test.HomeTest"/>
+</classes>
+</test>
+
+</suite>

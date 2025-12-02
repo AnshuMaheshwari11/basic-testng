@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Automation]" guice-stage="DEVELOPMENT">
+  <test name="home(failed)">
+    <classes>
+      <class name="training.firebaseapp.test.HomeTest">
+        <methods>
+          <include name="pageSetup"/>
+          <include name="fillForm"/>
+          <include name="loginWithValidCredentials"/>
+        </methods>
+      </class> <!-- training.firebaseapp.test.HomeTest -->
+    </classes>
+  </test> <!-- home(failed) -->
+</suite> <!-- Failed suite [Automation] -->
